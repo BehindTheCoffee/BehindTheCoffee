@@ -12,7 +12,7 @@
 </a>
 <img src="https://img.shields.io/badge/xFind-B91C1C?style=for-the-badge" alt="xFind" />
 <img src="https://img.shields.io/badge/Primeleak-B91C1C?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Primeleak" />
-<img src="https://hits.sh/github.com/martimbrg.svg?style=for-the-badge&label=Vues&color=B91C1C&labelColor=B91C1C" alt="Vues" />
+<img src="https://hits.sh/github.com/behindthecofee.svg?style=for-the-badge&label=Vues&color=B91C1C&labelColor=B91C1C" alt="Vues" />
 
 </div>
 
@@ -45,8 +45,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=martimbrg&show_icons=true&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&icon_color=FF1A1A&text_color=FFFFFF" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martimbrg&layout=compact&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&text_color=FFFFFF" alt="langs" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=behindthecofee&show_icons=true&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&icon_color=FF1A1A&text_color=FFFFFF" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=behindthecofee&layout=compact&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&text_color=FFFFFF" alt="langs" />
 
 </div>
 
