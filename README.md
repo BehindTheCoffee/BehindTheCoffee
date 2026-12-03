@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/behindthecofee/BehindTheCoffee/blob/main/banner.png" alt="xFind'" width="100%" />
+<img src="https://github.com/BehindTheCoffee/BehindTheCoffee/blob/main/banner.png" alt="xFind'" width="100%" />
 
 <h1>abyss'</h1>
 
