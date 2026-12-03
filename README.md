@@ -119,7 +119,7 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 | Projet | Rôle | Lien |
 |---|---|---|
 | **xFind** | Creator | [Rejoindre](https://discord.gg/xfindofficiel) |
-| **Primeleak** | Owner | — |
+| **Primeleak** | Owner | [Rejoindre](https://discord.gg/9tEr99UDQn) |
 
 ---
 
@@ -169,7 +169,7 @@ Je ne veux pas seulement utiliser les outils : je veux les comprendre, les modif
 
 <div align="center">
 
-### `ABYSS' // BUILD • EXPLORE • BREAK • SECURE`
+### `𝐂𝐮𝐫𝐢𝐨𝐬𝐢𝐭𝐲 𝐢𝐬 𝐦𝐲 𝐟𝐢𝐫𝐬𝐭 𝐞𝐱𝐩𝐥𝐨𝐢𝐭.`
 
 <sub>© abyss' · https://discord.gg/xfindofficiel</sub>
 
