@@ -25,7 +25,7 @@
 
 ---
 
-## `01` — 💻 Terminal
+## `01` ⤷ 💻 Terminal
 
 <div align="center">
 
@@ -35,7 +35,7 @@
 
 ---
 
-## `02` — 🧠 À propos
+## `02` ⤷ 🧠 À propos
 
 Développeur et passionné de cybersécurité. Je crée des bots, des sites et des outils, selon les projets pour la cyber ou pour tout autre usage.
 
@@ -43,18 +43,15 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 ---
 
-## `03` — 👤 Overview
+## `03` ⤷ 👤 Overview
 
-| | |
-|---|---|
-| 🏢 **Creator** | xFind |
-| 🏢 **Owner** | Primeleak |
-| 💬 **Discord** | `9uqtn` |
-| 🗣️ **Langues** | Français · Anglais · Allemand · et bien d'autres |
+- 🔎 ၊| *Creator of* **[xFind](https://discord.gg/xfindofficiel)**
+- 🏢 ၊| *Owner* **Primeleak**
+- 💬 ၊| *Discord* : **9uqtn**
 
 ---
 
-## `04` — 🔴 Cybersécurité
+## `04` ⤷ 🔴 Cybersécurité
 
 | Domaine | Description |
 |---|---|
@@ -65,7 +62,7 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 ---
 
-## `05` — 🔎 Renseignement
+## `05` ⤷ 🔎 Renseignement
 
 | Domaine | Description |
 |---|---|
@@ -75,7 +72,7 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 ---
 
-## `06` — 💻 Développement
+## `06` ⤷ 💻 Développement
 
 | Création | Description |
 |---|---|
@@ -86,7 +83,7 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 ---
 
-## `07` — 🛠️ Stack
+## `07` ⤷ 🛠️ Stack
 
 <div align="center">
 
@@ -113,11 +110,11 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 </div>
 
-> J'apprends une techno en construisant vraiment quelque chose avec.
+> Je n'ai pas tout mis afin d'éviter de faire une liste "trop longue".
 
 ---
 
-## `08` — 🚀 Projets
+## `08` ⤷ 🚀 Quelques projets
 
 | Projet | Rôle | Lien |
 |---|---|---|
@@ -126,7 +123,7 @@ En parallèle, je pratique la sécurité offensive et le renseignement en source
 
 ---
 
-## `09` — 🧭 État d'esprit
+## `09` ⤷ 🧭 État d'esprit
 
 ```text
 idée
@@ -143,7 +140,7 @@ Je ne veux pas seulement utiliser les outils : je veux les comprendre, les modif
 
 ---
 
-## `10` — 📊 Stats
+## `10` ⤷ 📊 Stats
 
 <div align="center">
 
@@ -155,7 +152,7 @@ Je ne veux pas seulement utiliser les outils : je veux les comprendre, les modif
 
 ---
 
-## `11` — 📬 Contact
+## `11` ⤷ 📬 Contact
 
 <div align="center">
 
