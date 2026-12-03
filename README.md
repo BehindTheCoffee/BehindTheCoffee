@@ -22,9 +22,9 @@
 
 ## 👨‍💻⤷ Overview
 
-- 🏢 ၊| *Owner* **xFind**
+- 🏢 ၊| *Creator* **xFind**
 - 🏢 ၊| *Owner* **Primeleak**
-- 💬 ၊| *Discord* : **à compléter**
+- 💬 ၊| *Discord* : **9uqtn**
 
 ## 🎯⤷ Spécialités
 
