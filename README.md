@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/behindthecofee/behindthecofee/main/banner.png" alt="abyss'" width="100%" />
+
 <h1>abyss'</h1>
 
 <h3>Développeur · Cybersécurité · OSINT / GEOINT</h3>
@@ -7,7 +9,7 @@
 
 <br/><br/>
 
-<a href="LIEN_DISCORD">
+<a href="https://discord.gg/xfindofficiel">
   <img src="https://img.shields.io/badge/Discord-B91C1C?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </a>
 <img src="https://img.shields.io/badge/xFind-B91C1C?style=for-the-badge" alt="xFind" />
