@@ -49,7 +49,7 @@
 
 <img src="https://img.shields.io/badge/🇫🇷_Français-B91C1C?style=for-the-badge" alt="Français" />
 <img src="https://img.shields.io/badge/🇬🇧_Anglais-B91C1C?style=for-the-badge" alt="Anglais" />
-<img src="https://img.shields.io/badge/🇵🇹_Portugais-B91C1C?style=for-the-badge" alt="Portugais" />
+<img src="https://img.shields.io/badge/🇩🇪_Allemand-B91C1C?style=for-the-badge" alt="Allemand" />
 <img src="https://img.shields.io/badge/🌍_Et_bien_d'autres-7F0000?style=for-the-badge" alt="Et bien d'autres" />
 
 </div>
