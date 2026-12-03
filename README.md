@@ -43,12 +43,23 @@
 
 </div>
 
-## 🏆⤷ Stats GitHub
+## 🗣️⤷ Langues
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=behindthecofee&show_icons=true&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&icon_color=FF1A1A&text_color=FFFFFF" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=behindthecofee&layout=compact&bg_color=0D0D0D&border_color=7F0000&title_color=FF1A1A&text_color=FFFFFF" alt="langs" />
+<img src="https://img.shields.io/badge/🇫🇷_Français-B91C1C?style=for-the-badge" alt="Français" />
+<img src="https://img.shields.io/badge/🇬🇧_Anglais-B91C1C?style=for-the-badge" alt="Anglais" />
+<img src="https://img.shields.io/badge/🇵🇹_Portugais-B91C1C?style=for-the-badge" alt="Portugais" />
+<img src="https://img.shields.io/badge/🌍_Et_bien_d'autres-7F0000?style=for-the-badge" alt="Et bien d'autres" />
+
+</div>
+
+## 📊⤷ Stats
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Repos-5-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+<img src="https://img.shields.io/badge/Projets-xFind_·_Primeleak-B91C1C?style=for-the-badge" alt="Projets" />
 
 </div>
 
