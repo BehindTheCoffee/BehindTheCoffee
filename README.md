@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/behindthecofee/martimbrg/blob/main/banner.png" alt="xFind'" width="100%" />
+<img src="https://github.com/behindthecofee/BehindTheCoffee/blob/main/banner.png" alt="xFind'" width="100%" />
 
 <h1>abyss'</h1>
 
@@ -14,7 +14,7 @@
 </a>
 <img src="https://img.shields.io/badge/xFind-B91C1C?style=for-the-badge" alt="xFind" />
 <img src="https://img.shields.io/badge/Primeleak-B91C1C?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Primeleak" />
-<img src="https://hits.sh/github.com/behindthecofee.svg?style=for-the-badge&label=Vues&color=B91C1C&labelColor=B91C1C" alt="Vues" />
+<img src="https://hits.sh/github.com/BehindTheCoffee.svg?style=for-the-badge&label=Vues&color=B91C1C&labelColor=B91C1C" alt="Vues" />
 
 </div>
 
