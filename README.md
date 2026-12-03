@@ -59,7 +59,7 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/Repos-5-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
-<img src="https://img.shields.io/badge/Projets-xFind_·_Primeleak-B91C1C?style=for-the-badge" alt="Projets" />
+<img src="https://img.shields.io/badge/Projets-xFind_·_Primeleak_·_Gouvernance-B91C1C?style=for-the-badge" alt="Projets" />
 
 </div>
 
