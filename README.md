@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BehindTheCoffee/BehindTheCoffee/main/terminal.svg" alt="terminal" width="720" />
+<img src="https://raw.githubusercontent.com/BehindTheCoffee/BehindTheCoffee/main/terminall.svg" alt="terminal" width="720" />
 
 </div>
 
