@@ -67,7 +67,7 @@
 
 <div align="center">
 
-<sub>© abyss' · xFind · Primeleak</sub>
+<sub>© abyss' · https://discord.gg/xfindofficiel</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F0000,100:FF1A1A&height=100&section=footer" alt="footer" />
 
