@@ -1,177 +1,127 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BehindTheCoffee/BehindTheCoffee/main/banner.png" alt="abyss'" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:B91C1C&height=180&section=header&text=abyss'&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Development%20%C2%B7%20Cybersecurity%20%C2%B7%20OSINT&descSize=16&descAlignY=60" width="100%" />
 
-<h1>abyss'</h1>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1500&color=FF4444&center=true&vCenter=true&width=600&lines=Developer+%26+Cybersecurity+Enthusiast;OSINT+%C2%B7+GEOINT+%C2%B7+SOCMINT;Bots%2C+Websites+%26+Custom+Tools;Always+learning%2C+building+and+improving" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF1A1A&center=true&vCenter=true&width=700&lines=Red+Team+%C2%B7+Pentest;OSINT+%C2%B7+GEOINT+%C2%B7+SOCMINT;Bots+%C2%B7+Sites+%C2%B7+Outils+sur+mesure;Python+%C2%B7+Rust+%C2%B7+PHP+%C2%B7+JS" alt="typing" />
+<br><br>
 
-<sub>Développeur · Cybersécurité · Renseignement en sources ouvertes</sub>
-
-<br/>
-
-<i>𝐈 𝐝𝐨𝐧'𝐭 𝐟𝐨𝐥𝐥𝐨𝐰 𝐭𝐫𝐞𝐧𝐝𝐬, 𝐈 𝐛𝐮𝐢𝐥𝐝 𝐭𝐡𝐞𝐦.</i>
-
-<br/><br/>
-
-<a href="https://discord.gg/xfindofficiel">
-  <img src="https://img.shields.io/badge/Discord-B91C1C?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-<img src="https://img.shields.io/badge/xFind-B91C1C?style=for-the-badge" alt="xFind" />
-<img src="https://img.shields.io/badge/Primeleak-B91C1C?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Primeleak" />
-<img src="https://hits.sh/github.com/BehindTheCoffee.svg?style=for-the-badge&label=Vues&color=B91C1C&labelColor=B91C1C" alt="Vues" />
+<a href="https://discord.gg/xfindofficiel"><img src="https://img.shields.io/badge/Discord-B91C1C?style=flat-square&logo=discord&logoColor=white" /></a>
+<a href="https://github.com/BehindTheCoffee"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<a href="https://discord.gg/9tEr99UDQn"><img src="https://img.shields.io/badge/Primeleak-B91C1C?style=flat-square&logo=githubsponsors&logoColor=white" /></a>
 
 </div>
 
 ---
 
-## `01` ⤷ 💻 Terminal
+## About
+
+Developer passionate about cybersecurity, programming and open-source intelligence.
+
+I build custom tools, Discord bots and websites while exploring security research, digital investigations and automation.
+
+---
+
+## Expertise
+
+- **Cybersecurity** — Red Team, Pentesting & Web Security
+- **Intelligence** — OSINT, GEOINT & SOCMINT
+- **Development** — Bots, Websites & Custom Tools
+- **Infrastructure** — Linux, Databases & Server Management
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BehindTheCoffee/BehindTheCoffee/main/terminall.svg" alt="terminal" width="720" />
+**Languages & Web**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,php&theme=dark" />
+
+**Databases & Data**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
+<br>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" />
+
+**Frameworks & Runtime**
+
+<img src="https://skillicons.dev/icons?i=nodejs,laravel&theme=dark" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=linux,windows,apple,docker,redis,nginx&theme=dark" />
+
+<img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/AI-8A2BE2?style=flat-square&logo=openai&logoColor=white" />
 
 </div>
 
 ---
 
-## `02` ⤷ 🧠 À propos
-
-Développeur et passionné de cybersécurité. Je crée des bots, des sites et des outils, selon les projets pour la cyber ou pour tout autre usage.
-
-En parallèle, je pratique la sécurité offensive et le renseignement en sources ouvertes, toujours dans un cadre légal et autorisé.
-
----
-
-## `03` ⤷ 👤 Overview
-
-- 🔎 ၊| *Creator of* **[xFind](https://discord.gg/xfindofficiel)**
-- 🏢 ၊| *Owner* **Primeleak**
-- 💬 ၊| *Discord* : **9uqtn**
-
----
-
-## `04` ⤷ 🔴 Cybersécurité
-
-| Domaine | Description |
-|---|---|
-| **Red Team** | Simulation d'attaques réalistes, de la reconnaissance jusqu'à l'objectif final, pour évaluer la résistance globale d'un système. |
-| **Pentest** | Test d'intrusion ciblé sur une application, un site ou un réseau : trouver les failles, démontrer leur impact et recommander des correctifs. |
-| **Reconnaissance** | Cartographie de la surface d'attaque : domaines, services exposés, technologies utilisées. |
-| **Sécurité web** | Analyse des failles courantes des applications web et de leurs mécanismes d'authentification. |
-
----
-
-## `05` ⤷ 🔎 Renseignement
-
-| Domaine | Description |
-|---|---|
-| **OSINT** | Collecte, recoupement et vérification d'informations issues de sources publiques. |
-| **GEOINT** | Localisation et vérification d'un lieu à partir d'images, de cartes et d'imagerie satellite. |
-| **SOCMINT** | Analyse des réseaux sociaux : profils, liens entre comptes, activité et empreinte numérique. |
-
----
-
-## `06` ⤷ 💻 Développement
-
-| Création | Description |
-|---|---|
-| **Bots Discord** | Commandes slash, tickets, modération et outils pour serveurs. |
-| **Sites web** | Sites et interfaces avec comptes utilisateurs, bases de données et back-end. |
-| **Scripts & outils** | Automatisation et utilitaires sur mesure, pour la cyber ou pour tout autre usage. |
-| **Bases de données** | Conception de schémas, gestion de comptes et de données. |
-
----
-
-## `07` ⤷ 🛠️ Stack
-
-<div align="center">
-
-**Langages**
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-
-**Bases de données**
-
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-
-
-**Outils**
-
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BehindTheCoffee)
-[![Discord](https://img.shields.io/badge/Discord_Bots-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xfindofficiel)
-
-</div>
-
-> Je n'ai pas tout mis afin d'éviter de faire une liste "trop longue".
-
----
-
-## `08` ⤷ 🚀 Quelques projets
-
-| Projet | Rôle | Lien |
-|---|---|---|
-| **xFind** | Creator | [Rejoindre](https://discord.gg/xfindofficiel) |
-| **Primeleak** | Owner | [Rejoindre](https://discord.gg/9tEr99UDQn) |
-
----
-
-## `09` ⤷ 🧭 État d'esprit
-
-```text
-idée
- │
- ├── explorer
- ├── prototyper
- ├── casser
- ├── comprendre pourquoi
- ├── reconstruire
- └── publier
-```
-
-Je ne veux pas seulement utiliser les outils : je veux les comprendre, les modifier et construire ceux qui n'existent pas encore.
-
----
-
-## `10` ⤷ 📊 Stats
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Repos-1-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
-<img src="https://img.shields.io/badge/Langages-5-B91C1C?style=for-the-badge" alt="Langages" />
-<img src="https://img.shields.io/badge/Langues-4%2B-B91C1C?style=for-the-badge" alt="Langues" />
-
-</div>
-
----
-
-## `11` ⤷ 📬 Contact
+## Projects
 
 <div align="center">
 
 <a href="https://discord.gg/xfindofficiel">
-  <img src="https://img.shields.io/badge/Discord-9uqtn-B91C1C?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+<img src="https://img.shields.io/badge/xFind-Multitask%20Project-B91C1C?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
+
+<a href="https://discord.gg/9tEr99UDQn">
+<img src="https://img.shields.io/badge/Primeleak-Project-7F0000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## Discord Presence
+
+<div align="center">
+
+<a href="https://discord.com/users/1555585609932865660">
+<img src="https://lanyard.cnrad.dev/api/1555585609932865660?theme=dark&bg=0d1117&borderRadius=12px" alt="Discord Presence" />
+</a>
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=BehindTheCoffee&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF4444&icon_color=B91C1C&text_color=c9d1d9" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BehindTheCoffee&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF4444&text_color=c9d1d9" />
+
+</div>
+
+---
+
+## Contact
+
+<div align="center">
+
+<a href="https://discord.gg/xfindofficiel">
+<img src="https://img.shields.io/badge/Discord-Join%20me-B91C1C?style=for-the-badge&logo=discord&logoColor=white" />
+</a>
+
 <a href="https://github.com/BehindTheCoffee">
-  <img src="https://img.shields.io/badge/GitHub-BehindTheCoffee-7F0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-BehindTheCoffee-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
+<br><br>
 
----
+**Curiosity is my first exploit.**
 
-<div align="center">
-
-### `𝐂𝐮𝐫𝐢𝐨𝐬𝐢𝐭𝐲 𝐢𝐬 𝐦𝐲 𝐟𝐢𝐫𝐬𝐭 𝐞𝐱𝐩𝐥𝐨𝐢𝐭.`
-
-<sub>© abyss' · https://discord.gg/xfindofficiel</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F0000,100:FF1A1A&height=100&section=footer" alt="footer" />
+<sub>© abyss' · Built with curiosity.</sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:B91C1C&height=100&section=footer" width="100%" />
